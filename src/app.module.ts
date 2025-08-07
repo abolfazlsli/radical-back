@@ -23,7 +23,7 @@ import { AuthModule } from './auth/auth.module';
         database: config.get<string>('DB_NAME'),
         autoLoadEntities: true,
         synchronize: true,
-      }),
+      }), 
     }),
     UsersModule,
     ExamModule,
